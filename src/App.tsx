@@ -4,6 +4,7 @@ import './components/CinematicMotion.css';
 import { useChapterMotion } from './hooks/useChapterMotion';
 import { SiteNavigation } from './components/SiteNavigation';
 import { Hero } from './components/Hero';
+import { LegacyExplorer } from './components/LegacyExplorer';
 import { AboutSection } from './components/AboutSection';
 import { CareerStatsSection } from './components/CareerStatsSection';
 import { MilestonesSection } from './components/MilestonesSection';
@@ -64,6 +65,7 @@ export function App() {
       <main id="main-content" tabIndex={-1}>
         <Hero />
         <AboutSection />
+        <LegacyExplorer />
         <CareerStatsSection />
         <MilestonesSection />
         <GallerySection />
