@@ -31,6 +31,7 @@ export function HeroSection() {
 
       const titleFade = smoothstep(0, .34, progress);
       const approach = progress * progress;
+      scene.style.setProperty('--portrait-opacity', String(1 - smoothstep(0, .48, progress)));
       scene.style.setProperty('--title-opacity', String(1 - titleFade));
       scene.style.setProperty('--title-rise', `${-16 * titleFade}px`);
       scene.style.setProperty('--car-scale', String(1 + 4 * approach));
@@ -62,6 +63,10 @@ export function HeroSection() {
     <section id="hero" className="drive-hero" ref={trackRef} aria-labelledby="drive-title">
       <div className="drive-scene" ref={sceneRef}>
         <div className="drive-stage">
+          <div className="drive-portraits" aria-hidden="true">
+            <div className="drive-portrait drive-portrait-human"><img src="/images/lh.png" alt="" width="718" height="835" decoding="async" /></div>
+            <div className="drive-portrait drive-portrait-goat"><img src="/images/hamilton-goat.png" alt="" width="1170" height="1337" decoding="async" /></div>
+          </div>
           <h1 id="drive-title" className="drive-title" aria-label="Sir Lewis Hamilton">
             <span className="drive-first-name">
               <span className="drive-honorific">SIR</span>
